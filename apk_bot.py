@@ -13,7 +13,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes, Messa
 BOT_TOKEN = os.environ.get("", "8874781393:AAHB22CNjQKqH6qJZQIOxWZPa_GLmvow8XA").strip()
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 GITHUB_REPO = os.environ.get("GITHUB_REPO", "Kmmostafizur817/apk-builder").strip()  # format: owner/repo
-GITHUB_BRANCH = os.environ.get("GITHUB_BRANCH", "master").strip() 
+GITHUB_BRANCH = os.environ.get("GITHUB_BRANCH", "main").strip() 
 WORKFLOW_FILE = "build-apk.yml"
 
 ALLOWED_WEB_EXTS = {
